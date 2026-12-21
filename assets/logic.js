@@ -14,6 +14,12 @@ export function downloadUrl(name) {
   return `https://github.com/${REPO}/releases/latest/download/${name}`;
 }
 
+// Direct link to a file in this release; falls back to latest/download when unknown.
+export function assetUrl(release, name) {
+  const a = release && release !== "error" ? (release.assets || []).find((x) => x.name === name) : null;
+  return a?.browser_download_url || downloadUrl(name);
+}
+
 // Order matters: phones first (iOS says "like Mac OS X", Android says "Linux").
 export function detectOS(userAgent = "", platform = "") {
   const ua = userAgent || "";
@@ -49,9 +55,10 @@ export function formSubject(type, name) {
   return `Syncport beta: ${type} from ${who}`;
 }
 
-export const RELEASE_API = `https://api.github.com/repos/${REPO}/releases/latest`;
+// /releases (not /releases/latest) so a release marked "pre-release" still counts.
+export const RELEASE_API = `https://api.github.com/repos/${REPO}/releases?per_page=1`;
 
-// Returns the latest release JSON, null when none is published (404),
+// Returns the newest release JSON, null when none is published,
 // or "error" when GitHub can't be asked (rate limit, offline, timeout).
 export async function fetchRelease(fetchFn = globalThis.fetch) {
   try {
@@ -60,7 +67,8 @@ export async function fetchRelease(fetchFn = globalThis.fetch) {
     const res = await fetchFn(RELEASE_API, opts);
     if (res.status === 404) return null;
     if (!res.ok) return "error";
-    return await res.json();
+    const list = await res.json();
+    return Array.isArray(list) && list.length ? list[0] : null;
   } catch {
     return "error";
   }

@@ -1,4 +1,4 @@
-import { ASSETS, downloadUrl, detectOS, availability, versionLabel, fetchRelease, buildPayload, submitFeedback } from "./logic.js";
+import { ASSETS, downloadUrl, detectOS, availability, versionLabel, fetchRelease, assetUrl, buildPayload, submitFeedback } from "./logic.js";
 
 const $ = (s) => document.querySelector(s);
 const OS_NAMES = { mac: "macOS", windows: "Windows", linux: "Linux" };
@@ -33,7 +33,10 @@ async function setupDownloads() {
   const release = await fetchRelease();
   const avail = availability(release);
   for (const a of document.querySelectorAll("a.dl[data-asset]")) {
-    if (avail[a.dataset.asset]) continue;
+    if (avail[a.dataset.asset]) {
+      a.href = assetUrl(release, a.dataset.asset);
+      continue;
+    }
     a.setAttribute("aria-disabled", "true");
     a.removeAttribute("href");
     a.textContent = a.id === "hero-download" ? "Coming soon for your OS" : "Coming soon";

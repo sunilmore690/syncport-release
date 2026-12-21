@@ -12,6 +12,7 @@
   line-height: 1.55;
 }
 * { box-sizing: border-box; }
+html { scroll-padding-top: 72px; }
 body { margin: 0; }
 img { max-width: 100%; height: auto; display: block; }
 a { color: var(--brand); }
