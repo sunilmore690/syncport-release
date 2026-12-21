@@ -65,3 +65,32 @@ export async function fetchRelease(fetchFn = globalThis.fetch) {
     return "error";
   }
 }
+
+export const FORM_ENDPOINT = "https://api.web3forms.com/submit";
+const FORM_KEY = "9920bf0f-6cc0-440e-8289-47e49bf3ebe9"; // Web3Forms keys are public by design.
+const NETWORK_ERROR = "Couldn't send — check your connection and try again.";
+
+export function buildPayload(fields) {
+  return {
+    ...fields,
+    access_key: FORM_KEY,
+    subject: formSubject(fields.type, fields.name),
+    replyto: fields.email,
+    from_name: "Syncport website",
+  };
+}
+
+export async function submitFeedback(payload, fetchFn = globalThis.fetch) {
+  try {
+    const res = await fetchFn(FORM_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json" },
+      body: JSON.stringify(payload),
+    });
+    const data = await res.json();
+    if (data.success === true) return { ok: true, message: "Thanks! I'll reply soon." };
+    return { ok: false, message: data.message || NETWORK_ERROR };
+  } catch {
+    return { ok: false, message: NETWORK_ERROR };
+  }
+}

@@ -1,4 +1,4 @@
-import { ASSETS, downloadUrl, detectOS, availability, versionLabel, fetchRelease } from "./logic.js";
+import { ASSETS, downloadUrl, detectOS, availability, versionLabel, fetchRelease, buildPayload, submitFeedback } from "./logic.js";
 
 const $ = (s) => document.querySelector(s);
 const OS_NAMES = { mac: "macOS", windows: "Windows", linux: "Linux" };
@@ -75,6 +75,44 @@ function setupGallery() {
   });
 }
 
+function setupForm() {
+  const form = $("#feedback-form");
+  const button = $("#form-submit");
+  const status = $("#form-status");
+  const show = (text, cls) => { status.textContent = text; status.className = cls; };
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    if (button.disabled) return; // already sending
+    if (!form.reportValidity()) return;
+    const data = new FormData(form);
+    const fields = {
+      name: data.get("name").trim(),
+      email: data.get("email").trim(),
+      type: data.get("type"),
+      message: data.get("message").trim(),
+      os: data.get("os").trim(),
+      app_version: data.get("app_version").trim(),
+      botcheck: data.get("botcheck") ? "on" : "",
+    };
+    // Bots tick the hidden box; pretend it worked and send nothing.
+    if (fields.botcheck) {
+      form.reset();
+      show("Thanks! I'll reply soon.", "ok");
+      return;
+    }
+    button.disabled = true;
+    button.textContent = "Sending…";
+    show("", "");
+    const result = await submitFeedback(buildPayload(fields));
+    button.disabled = false;
+    button.textContent = "Send";
+    if (result.ok) form.reset();
+    show(result.message, result.ok ? "ok" : "err");
+  });
+}
+
 setupHero(currentOS());
+setupForm();
 setupGallery();
 setupDownloads();
