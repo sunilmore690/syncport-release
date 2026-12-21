@@ -48,3 +48,20 @@ export function formSubject(type, name) {
   const who = (name || "").trim() || "a tester";
   return `Syncport beta: ${type} from ${who}`;
 }
+
+export const RELEASE_API = `https://api.github.com/repos/${REPO}/releases/latest`;
+
+// Returns the latest release JSON, null when none is published (404),
+// or "error" when GitHub can't be asked (rate limit, offline, timeout).
+export async function fetchRelease(fetchFn = globalThis.fetch) {
+  try {
+    const opts = { headers: { Accept: "application/vnd.github+json" } };
+    if (typeof AbortSignal !== "undefined" && AbortSignal.timeout) opts.signal = AbortSignal.timeout(5000);
+    const res = await fetchFn(RELEASE_API, opts);
+    if (res.status === 404) return null;
+    if (!res.ok) return "error";
+    return await res.json();
+  } catch {
+    return "error";
+  }
+}
