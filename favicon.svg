@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- Syncport app icon: one file hub connected to many ports. Apple icon grid: 824px body, 100px margin. -->
+  <rect x="100" y="100" width="824" height="824" rx="185" fill="#0E5A8A"/>
+  <g transform="translate(100,100) scale(5.15)">
+  <g transform="translate(80,80) scale(0.86) translate(-80,-75)">
+    <g stroke="#B5D4F4" stroke-width="7" stroke-linecap="round">
+      <line x1="80" y1="56" x2="80" y2="32"/>
+      <line x1="62" y1="100" x2="34" y2="121"/>
+      <line x1="98" y1="100" x2="126" y2="121"/>
+    </g>
+    <circle cx="80" cy="24" r="12" fill="#FFFFFF"/>
+    <circle cx="27" cy="126" r="12" fill="#FFFFFF"/>
+    <circle cx="133" cy="126" r="12" fill="#FFFFFF"/>
+    <path d="M64 56 L88 56 L100 68 L100 106 Q100 111 95 111 L64 111 Q59 111 59 106 L59 61 Q59 56 64 56 Z" fill="#FFFFFF"/>
+    <path d="M88 56 L88 68 L100 68 Z" fill="#B5D4F4"/>
+  </g>
+  </g>
+</svg>

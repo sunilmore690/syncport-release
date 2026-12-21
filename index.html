@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Syncport — sync any folder with any storage</title>
+  <meta name="description" content="Syncport is a desktop app that syncs folders with local drives, FTP, SFTP, WebDAV, S3, Google Drive, Dropbox and OneDrive. Free beta for macOS, Windows and Linux.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Syncport — sync any folder with any storage">
+  <meta property="og:description" content="Two-way sync, conflicts you can resolve, one app for every place your files live. Free beta.">
+  <meta property="og:url" content="https://sunilmore690.github.io/syncport-release/">
+  <meta property="og:image" content="https://sunilmore690.github.io/syncport-release/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="assets/site.css">
+  <script type="module" src="assets/site.js"></script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top"><img src="assets/logo.svg" alt="" width="30" height="30"> Syncport <span class="badge">BETA</span></a>
+      <nav aria-label="Sections">
+        <a href="#features">Features</a>
+        <a href="#download">Download</a>
+        <a href="#feedback">Feedback</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <h1>Sync any folder with any storage.</h1>
+        <p class="lead">Local drives, FTP, SFTP, WebDAV, S3, Google Drive, Dropbox, OneDrive — one app, two-way sync, conflicts you can actually resolve.</p>
+        <div class="hero-actions">
+          <a id="hero-download" class="btn btn-light" href="#download">Download Syncport</a>
+          <a class="btn btn-outline" href="#download">Other platforms</a>
+        </div>
+        <p id="hero-note" class="hero-note">Free during beta<span id="version" hidden></span> · macOS 12+, Windows 10+, Linux</p>
+        <div class="hero-shot">
+          <picture>
+            <source srcset="assets/shots/pairs.webp" type="image/webp">
+            <img src="assets/shots/pairs.png" width="1099" height="719" alt="Syncport Sync Pairs screen listing three pairs: a mirror, a versioned backup and a two-way sync">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <h2>What it does</h2>
+        <div class="grid3">
+          <div class="card"><h3>🔁 Two-way sync</h3><p>Changes on either side reach the other. Renames are detected.</p></div>
+          <div class="card"><h3>🪞 Mirror, Update, Backup</h3><p>One-way modes; Backup keeps old versions instead of overwriting.</p></div>
+          <div class="card"><h3>⚖️ Conflict screen</h3><p>File changed on both sides? Keep one, keep both, or decide per file.</p></div>
+          <div class="card"><h3>👀 Dry-run preview</h3><p>See every copy and delete before anything runs.</p></div>
+          <div class="card"><h3>⏱ Schedule or live</h3><p>Run manually, on a timer, or whenever files change.</p></div>
+          <div class="card"><h3>🔒 Keychain secrets</h3><p>Passwords and tokens stay in your OS keychain, never in plain files.</p></div>
+        </div>
+        <p class="works-with">Works with: Local · FTP/FTPS · SFTP · WebDAV · S3 / R2 / MinIO · Google Drive · Dropbox · OneDrive</p>
+      </div>
+    </section>
+
+    <section id="screens" class="section">
+      <div class="container">
+        <h2>See it in action</h2>
+        <button id="gallery-open" class="gallery-main" type="button" aria-label="Enlarge screenshot">
+          <picture>
+            <source id="gallery-source" srcset="assets/shots/pairs.webp" type="image/webp">
+            <img id="gallery-main" src="assets/shots/pairs.png" width="1099" height="719" alt="Sync pairs screen">
+          </picture>
+        </button>
+        <p id="gallery-caption" class="caption">Create a pair, pick a mode, preview, sync.</p>
+        <div class="thumbs" role="group" aria-label="Screenshots">
+          <button class="thumb" type="button" aria-current="true" data-shot="pairs" data-alt="Sync pairs screen" data-caption="Create a pair, pick a mode, preview, sync."><img src="assets/shots/pairs.webp" alt="" width="120" height="79"><span>Sync pairs</span></button>
+          <button class="thumb" type="button" data-shot="connections" data-alt="Connections screen with local folders, FTP, WebDAV and S3" data-caption="Local folders, FTP, WebDAV, S3 and cloud in one list."><img src="assets/shots/connections.webp" alt="" width="120" height="79"><span>Connections</span></button>
+          <button class="thumb" type="button" data-shot="browser" data-alt="File browser showing photos in a folder" data-caption="Browse, upload, download and rename on any connection."><img src="assets/shots/browser.webp" alt="" width="120" height="79"><span>File browser</span></button>
+          <button class="thumb" type="button" data-shot="activity" data-alt="Activity screen with sync history" data-caption="Every run: what was copied, deleted, and how long it took."><img src="assets/shots/activity.webp" alt="" width="120" height="79"><span>Activity</span></button>
+          <button class="thumb" type="button" data-shot="conflicts" data-alt="Conflicts screen with keep source, keep destination and keep both" data-caption="Changed on both sides? You choose — nothing is overwritten."><img src="assets/shots/conflicts.webp" alt="" width="120" height="79"><span>Conflicts</span></button>
+        </div>
+        <dialog id="lightbox" aria-label="Screenshot">
+          <img src="assets/shots/pairs.png" alt="">
+          <form method="dialog"><button class="lightbox-close" aria-label="Close">✕</button></form>
+        </dialog>
+      </div>
+    </section>
+
+    <section id="download" class="section alt">
+      <div class="container">
+        <h2>Download</h2>
+        <div class="grid3">
+          <div class="card dl-card" data-os="mac">
+            <h3>🍎 macOS</h3>
+            <p class="muted">Apple Silicon + Intel · .dmg</p>
+            <a class="btn btn-primary dl" data-asset="Syncport-macOS.dmg" href="https://github.com/sunilmore690/syncport-release/releases/latest/download/Syncport-macOS.dmg">Download</a>
+            <p class="steps"><strong>First open:</strong> double-click Syncport → macOS blocks it → open <em>System Settings › Privacy &amp; Security</em> → <strong>Open Anyway</strong>.</p>
+            <p class="steps">Or in Terminal:</p>
+            <code class="cmd">xattr -dr com.apple.quarantine /Applications/Syncport.app</code>
+          </div>
+          <div class="card dl-card" data-os="windows">
+            <h3>🪟 Windows</h3>
+            <p class="muted">Windows 10/11 · installer .exe</p>
+            <a class="btn btn-primary dl" data-asset="Syncport-Windows-Setup.exe" href="https://github.com/sunilmore690/syncport-release/releases/latest/download/Syncport-Windows-Setup.exe">Download</a>
+            <p class="steps"><strong>First open:</strong> "Windows protected your PC" → <strong>More info</strong> → <strong>Run anyway</strong>.</p>
+          </div>
+          <div class="card dl-card" data-os="linux">
+            <h3>🐧 Linux</h3>
+            <p class="muted">x86_64 · AppImage or .deb</p>
+            <div class="dl-row">
+              <a class="btn btn-primary dl" data-asset="Syncport-Linux.AppImage" href="https://github.com/sunilmore690/syncport-release/releases/latest/download/Syncport-Linux.AppImage">AppImage</a>
+              <a class="btn btn-secondary dl" data-asset="Syncport-Linux.deb" href="https://github.com/sunilmore690/syncport-release/releases/latest/download/Syncport-Linux.deb">.deb</a>
+            </div>
+            <p class="steps"><strong>First open:</strong></p>
+            <code class="cmd">chmod +x Syncport-Linux.AppImage &amp;&amp; ./Syncport-Linux.AppImage</code>
+          </div>
+        </div>
+        <p class="note">Beta builds aren't signed yet, so your OS asks once. · <a href="https://github.com/sunilmore690/syncport-release/releases">All releases &amp; changelog</a></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid2">
+        <div id="feedback" class="card">
+          <h2 class="h2-left">Beta feedback &amp; contact</h2>
+          <p class="muted">Bug, idea, or question — it goes straight to my inbox.</p>
+          <form id="feedback-form" novalidate>
+            <input type="hidden" name="access_key" value="9920bf0f-6cc0-440e-8289-47e49bf3ebe9">
+            <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="row2">
+              <label>Name<input name="name" required autocomplete="name"></label>
+              <label>Email<input name="email" type="email" required autocomplete="email"></label>
+            </div>
+            <label>Type
+              <select name="type">
+                <option>Feedback</option>
+                <option>Bug</option>
+                <option>Question</option>
+              </select>
+            </label>
+            <label>Message<textarea name="message" rows="5" required placeholder="For bugs: what you did, what happened, what you expected."></textarea></label>
+            <div class="row2">
+              <label>Your OS <span class="muted">(optional)</span><input name="os" placeholder="e.g. macOS 15"></label>
+              <label>App version <span class="muted">(optional)</span><input name="app_version" placeholder="e.g. 0.1.0"></label>
+            </div>
+            <div class="form-actions">
+              <button id="form-submit" class="btn btn-primary" type="submit">Send</button>
+              <p id="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+        <div id="about" class="card about">
+          <div class="about-head">
+            <div class="avatar" aria-hidden="true">SM</div>
+            <div><p class="eyebrow">Made by</p><h2 class="h2-left">Sunil More</h2></div>
+          </div>
+          <p>I built FileZapp, an FTP client, back in 2017. Syncport is its successor: one app for every place your files live, with sync you can trust.</p>
+          <a class="btn btn-secondary" href="https://sunilmore.com">More about me → sunilmore.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© 2026 Sunil More · Syncport beta</span>
+      <span><a href="https://github.com/sunilmore690/syncport-release#licenses">Open-source licenses</a> · <a href="https://github.com/sunilmore690/syncport-release/releases">Changelog</a></span>
+    </div>
+  </footer>
+</body>
+</html>
