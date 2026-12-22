@@ -3,17 +3,46 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Syncport — sync any folder with any storage</title>
-  <meta name="description" content="Syncport is a desktop app that syncs folders with local drives, FTP, SFTP, WebDAV, S3, Google Drive, Dropbox and OneDrive. Free beta for macOS, Windows and Linux.">
+  <title>Syncport: file sync app for Mac – FTP, SFTP, S3, Google Drive</title>
+  <meta name="description" content="Free Mac app to sync and back up folders with FTP, SFTP, WebDAV, S3, Google Drive, Dropbox and OneDrive. Two-way sync, schedules and versioned backup.">
+  <link rel="canonical" href="https://syncport.sunilmore.com/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Syncport — sync any folder with any storage">
   <meta property="og:description" content="Two-way sync, conflicts you can resolve, one app for every place your files live. Free beta.">
   <meta property="og:url" content="https://syncport.sunilmore.com/">
   <meta property="og:image" content="https://syncport.sunilmore.com/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Syncport: sync any folder with any storage, with the Sync Pairs screen">
+  <meta property="og:site_name" content="Syncport">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="assets/site.css">
   <script type="module" src="assets/site.js"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Syncport",
+  "description": "Free Mac app to sync and back up folders with FTP, SFTP, WebDAV, S3, Google Drive, Dropbox and OneDrive. Two-way sync, schedules and versioned backup.",
+  "url": "https://syncport.sunilmore.com/",
+  "image": "https://syncport.sunilmore.com/assets/og.png",
+  "screenshot": "https://syncport.sunilmore.com/assets/shots/pairs.png",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "macOS 12 or later",
+  "downloadUrl": "https://github.com/sunilmore690/syncport-release/releases/latest/download/Syncport-macOS.dmg",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Sunil More",
+    "url": "https://sunilmore.com"
+  }
+}
+  </script>
 </head>
 <body>
   <header class="nav">
@@ -68,16 +97,16 @@
         <button id="gallery-open" class="gallery-main" type="button" aria-label="Enlarge screenshot">
           <picture>
             <source id="gallery-source" srcset="assets/shots/pairs.webp" type="image/webp">
-            <img id="gallery-main" src="assets/shots/pairs.png" width="1100" height="720" alt="Sync pairs screen">
+            <img id="gallery-main" loading="lazy" src="assets/shots/pairs.png" width="1100" height="720" alt="Sync pairs screen">
           </picture>
         </button>
         <p id="gallery-caption" class="caption">Create a pair, pick a mode, preview, sync.</p>
         <div class="thumbs" role="group" aria-label="Screenshots">
-          <button class="thumb" type="button" aria-current="true" data-shot="pairs" data-alt="Sync pairs screen" data-caption="Create a pair, pick a mode, preview, sync."><img src="assets/shots/pairs.webp" alt="" width="120" height="79"><span>Sync pairs</span></button>
-          <button class="thumb" type="button" data-shot="connections" data-alt="Connections screen with local folders, FTP, WebDAV and S3" data-caption="Local folders, FTP, WebDAV, S3 and cloud in one list."><img src="assets/shots/connections.webp" alt="" width="120" height="79"><span>Connections</span></button>
-          <button class="thumb" type="button" data-shot="browser" data-alt="Files screen with three connections open in tabs, and an upload and a download running in the bar at the bottom" data-caption="Open several connections in tabs. Uploads and downloads keep running in the bar below."><img src="assets/shots/browser.webp" alt="" width="120" height="79"><span>Files</span></button>
-          <button class="thumb" type="button" data-shot="activity" data-alt="Activity screen with sync history" data-caption="Every run: what was copied, deleted, and how long it took."><img src="assets/shots/activity.webp" alt="" width="120" height="79"><span>Activity</span></button>
-          <button class="thumb" type="button" data-shot="conflicts" data-alt="Conflicts screen with keep source, keep destination and keep both" data-caption="Changed on both sides? You choose — nothing is overwritten."><img src="assets/shots/conflicts.webp" alt="" width="120" height="79"><span>Conflicts</span></button>
+          <button class="thumb" type="button" aria-current="true" data-shot="pairs" data-alt="Sync pairs screen" data-caption="Create a pair, pick a mode, preview, sync."><img src="assets/shots/pairs.webp" alt="" loading="lazy" width="120" height="79"><span>Sync pairs</span></button>
+          <button class="thumb" type="button" data-shot="connections" data-alt="Connections screen with local folders, FTP, WebDAV and S3" data-caption="Local folders, FTP, WebDAV, S3 and cloud in one list."><img src="assets/shots/connections.webp" alt="" loading="lazy" width="120" height="79"><span>Connections</span></button>
+          <button class="thumb" type="button" data-shot="browser" data-alt="Files screen with three connections open in tabs, and an upload and a download running in the bar at the bottom" data-caption="Open several connections in tabs. Uploads and downloads keep running in the bar below."><img src="assets/shots/browser.webp" alt="" loading="lazy" width="120" height="79"><span>Files</span></button>
+          <button class="thumb" type="button" data-shot="activity" data-alt="Activity screen with sync history" data-caption="Every run: what was copied, deleted, and how long it took."><img src="assets/shots/activity.webp" alt="" loading="lazy" width="120" height="79"><span>Activity</span></button>
+          <button class="thumb" type="button" data-shot="conflicts" data-alt="Conflicts screen with keep source, keep destination and keep both" data-caption="Changed on both sides? You choose — nothing is overwritten."><img src="assets/shots/conflicts.webp" alt="" loading="lazy" width="120" height="79"><span>Conflicts</span></button>
         </div>
         <dialog id="lightbox" aria-label="Screenshot">
           <img src="assets/shots/pairs.png" alt="">
