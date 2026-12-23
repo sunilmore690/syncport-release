@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "version": "0.4.2",
-  "notes": "You can now edit text files inside Syncport, on any connection.\n\n- On the Files screen, right-click a text file and choose Edit, or select it and click Edit in the bar above the list.\n- It opens plain text, CSV, JSON, YAML, settings files and most programming files, such as JavaScript, Vue and Python, up to 1 MB.\n- Save with the Save button or Command-S. Syncport tells you if the file changed since you opened it, and asks before closing with unsaved changes.\n- If a save is cut off, the old version of the file is put back, or kept next to it.\n- Right-clicking files and folders also offers Download, Rename and Delete.\n",
-  "publishedAt": "2026-12-23T11:09:12Z",
+  "version": "0.4.3",
+  "notes": "Syncport now has a dark look, and the text editor shows code in colour.\n\n- Choose Auto, Light or Dark in Settings. Auto follows your Mac. The text editor uses the same choice.\n- Colours for JSON, YAML, JavaScript, TypeScript, Vue, HTML, CSS, Python, PHP, Go, Java, SQL, shell scripts, Markdown and many more.\n- Line numbers, and matching brackets are marked.\n- Find and replace with Command-F.\n- Tab indents, using the spaces or tabs the file already has.\n- Turn on \"Wrap long lines\" to read long lines without scrolling sideways.\n- Syncport asks before it quits if a file has unsaved changes, and waits with updates until you save or close it.\n",
+  "publishedAt": "2026-12-23T12:05:41Z",
   "artifacts": [
     {
-      "url": "https://github.com/sunilmore690/syncport-release/releases/download/v0.4.2/Syncport-macOS-universal.zip",
+      "url": "https://github.com/sunilmore690/syncport-release/releases/download/v0.4.3/Syncport-macOS-universal.zip",
       "platform": "darwin",
-      "size": 38519113,
+      "size": 39671716,
       "digestAlgo": "sha512",
-      "digest": "SSiHhoa3TVikUgmCf4uqHoWaSBr2ylP5AllWL/Ix6Sw8aJKqpy+K7PnO4+DwgjmI5zSMrodrnYjaZ85L22x2xg==",
+      "digest": "GKqAaIzyk8hLenII8+OG7atHgIL7yUh2AUUFAqvth7MYPOOifpD0qRqoaHm9eDQx0OAm5ztGfxFszq1DVkfZPA==",
       "signatureAlgo": "ed25519ph",
-      "signature": "saWG0KklWUsfhrGyfCEixm80cHS0FkFVRmQ6U3GXuOZjFE+lsj11TL/wis8I6xe7kw5IAewn26pu1qAJut3YBw=="
+      "signature": "259AL4GUh2wDAhkhMiKXp6Oqq98ROHab77y3k0ndBHagrD455xUDjao0gDHb0ePC2qa+IuwbzVFp2kS6H5pRDA=="
     }
   ]
 }
