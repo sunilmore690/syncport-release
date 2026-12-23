@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "version": "0.4.1",
+  "notes": "Syncport can now update itself. From this version on, you no longer download new versions by hand.\n\n- Syncport looks for a new version when it starts and once a day. You can also check in Settings, under About.\n- When there is one, you see it in the sidebar with a list of what is new. Click Update to install it.\n- Nothing is installed without your click, and Syncport does not restart while a sync or transfer is running.\n- Every update is checked before it is installed. A changed or damaged download is refused.\n- Your connections, sync pairs and history are kept.\n",
+  "publishedAt": "2026-12-23T10:36:32Z",
+  "artifacts": [
+    {
+      "url": "https://github.com/sunilmore690/syncport-release/releases/download/v0.4.1/Syncport-macOS-universal.zip",
+      "platform": "darwin",
+      "size": 38484706,
+      "digestAlgo": "sha512",
+      "digest": "Q247vXQiBHFcGVfsQnh3eUb79Aet0R5EQJbNK7A6WAf7D0Xly5W/fLN4B6xzRVwSAe5XA04zc7CjqpDrTI7wYw==",
+      "signatureAlgo": "ed25519ph",
+      "signature": "Vo7a3zX2skjhZa8aubzMs0SIMC8VZxzTQX5Av1gGkd5vDv0Akd36NJCjLu1UH11ZVYTjSStaPKfZ9w47xxr/Cg=="
+    }
+  ]
+}
