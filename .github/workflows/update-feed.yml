@@ -1,0 +1,64 @@
+# When a release is published, offer it to installed apps: check it, then
+# put its macos.json on the site as updates/macos.json.
+name: Update feed
+
+on:
+  release:
+    types: [released]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Published release, for example v0.4.0
+        required: true
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: update-feed
+
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    env:
+      TAG: ${{ inputs.tag || github.event.release.tag_name }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+          cache: false
+      - name: Install Wails CLI
+        run: CGO_ENABLED=0 go install github.com/wailsapp/wails/v3/cmd/wails3@v3.1.0
+      - name: Check the release and write the feed
+        run: .github/scripts/feed.sh "$TAG"
+      - name: Put it on the site
+        run: |
+          git add updates
+          if git diff --cached --quiet; then
+            echo "No change"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Offer $TAG as an update"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          # Pushes made by a workflow do not publish the site; ask for it.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+      - name: Wait until the site has it
+        run: |
+          [ -e updates/macos.json ] || exit 0
+          for _ in $(seq 40); do
+            if curl -fsSL "https://syncport.sunilmore.com/updates/macos.json?$RANDOM" | cmp -s - updates/macos.json; then
+              echo "Users are now offered $TAG." >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            fi
+            sleep 15
+          done
+          echo "::error::The site still has the old feed. Push any commit to main to publish it."
+          exit 1
