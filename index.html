@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Syncport: file sync app for Mac – FTP, SFTP, S3, Google Drive</title>
-  <meta name="description" content="Free Mac app to sync and back up folders with FTP, SFTP, WebDAV, S3, Google Drive, Dropbox and OneDrive. Two-way sync, schedules and versioned backup.">
+  <meta name="description" content="Free Mac app to sync and back up folders with NAS (SMB), FTP, SFTP, WebDAV, S3, Google Drive, Dropbox, OneDrive and more. Two-way sync and backup.">
   <link rel="canonical" href="https://syncport.sunilmore.com/">
   <meta name="google-site-verification" content="bYM8uvtJTaLMY0PkxIGKaXTa80Bpuxo-C-jgzYsrVEA">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -25,7 +25,7 @@
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "Syncport",
-  "description": "Free Mac app to sync and back up folders with FTP, SFTP, WebDAV, S3, Google Drive, Dropbox and OneDrive. Two-way sync, schedules and versioned backup.",
+  "description": "Free Mac app to sync and back up folders with NAS (SMB), FTP, SFTP, WebDAV, S3, Google Drive, Dropbox, OneDrive and more. Two-way sync and backup.",
   "url": "https://syncport.sunilmore.com/",
   "image": "https://syncport.sunilmore.com/assets/og.png",
   "screenshot": "https://syncport.sunilmore.com/assets/shots/pairs.png",
@@ -62,7 +62,7 @@
     <section class="hero">
       <div class="container">
         <h1>Sync any folder with any storage.</h1>
-        <p class="lead">Local drives, FTP, SFTP, WebDAV, S3, Google Drive, Dropbox, OneDrive — one app, two-way sync, conflicts you can actually resolve.</p>
+        <p class="lead">Local drives, NAS, FTP, SFTP, WebDAV, S3, Google Drive, Dropbox, OneDrive and more — one app, two-way sync, conflicts you can actually resolve.</p>
         <div class="hero-actions">
           <a id="hero-download" class="btn btn-light" href="#download">Download Syncport</a>
           <a class="btn btn-outline" href="#download">Other platforms</a>
@@ -87,8 +87,11 @@
           <div class="card"><h3>👀 Dry-run preview</h3><p>See every copy and delete before anything runs.</p></div>
           <div class="card"><h3>⏱ Schedule or live</h3><p>Run manually, on a timer, or whenever files change.</p></div>
           <div class="card"><h3>🔒 Keychain secrets</h3><p>Passwords and tokens stay in your OS keychain, never in plain files.</p></div>
+          <div class="card"><h3>🛡️ Encrypted folders</h3><p>Files and names are encrypted before they leave your computer.</p></div>
+          <div class="card"><h3>🗂 Files in tabs</h3><p>Browse several connections in tabs; upload, download and rename.</p></div>
+          <div class="card"><h3>📡 Easy setup</h3><p>Find servers on your network and pick shares, buckets and folders from a list.</p></div>
         </div>
-        <p class="works-with">Works with: Local · FTP/FTPS · SFTP · WebDAV · S3 / R2 / MinIO · Google Drive · Dropbox · OneDrive</p>
+        <p class="works-with">Works with: Local · Windows shares / NAS (SMB) · FTP/FTPS · SFTP · WebDAV · S3 / R2 / B2 / MinIO · Google Drive · Dropbox · OneDrive · SharePoint / Teams · Box · pCloud · MEGA · Azure Blob · Google Cloud Storage</p>
       </div>
     </section>
 
@@ -104,8 +107,8 @@
         <p id="gallery-caption" class="caption">Create a pair, pick a mode, preview, sync.</p>
         <div class="thumbs" role="group" aria-label="Screenshots">
           <button class="thumb" type="button" aria-current="true" data-shot="pairs" data-alt="Sync pairs screen" data-caption="Create a pair, pick a mode, preview, sync."><img src="assets/shots/pairs.webp" alt="" loading="lazy" width="120" height="79"><span>Sync pairs</span></button>
-          <button class="thumb" type="button" data-shot="connections" data-alt="Connections screen with local folders, FTP, WebDAV and S3" data-caption="Local folders, FTP, WebDAV, S3 and cloud in one list."><img src="assets/shots/connections.webp" alt="" loading="lazy" width="120" height="79"><span>Connections</span></button>
-          <button class="thumb" type="button" data-shot="browser" data-alt="Files screen with three connections open in tabs, and an upload and a download running in the bar at the bottom" data-caption="Open several connections in tabs. Uploads and downloads keep running in the bar below."><img src="assets/shots/browser.webp" alt="" loading="lazy" width="120" height="79"><span>Files</span></button>
+          <button class="thumb" type="button" data-shot="connections" data-alt="Connections screen with local folders, a NAS, FTP, WebDAV and S3" data-caption="Local folders, NAS, FTP, WebDAV, S3 and cloud in one list."><img src="assets/shots/connections.webp" alt="" loading="lazy" width="120" height="79"><span>Connections</span></button>
+          <button class="thumb" type="button" data-shot="browser" data-alt="Files screen with three connections open in tabs, and an upload and a download running in the bar at the bottom" data-caption="Open several connections in tabs. Uploads and downloads keep running in the bar below; filter them by connection."><img src="assets/shots/browser.webp" alt="" loading="lazy" width="120" height="79"><span>Files</span></button>
           <button class="thumb" type="button" data-shot="activity" data-alt="Activity screen with sync history" data-caption="Every run: what was copied, deleted, and how long it took."><img src="assets/shots/activity.webp" alt="" loading="lazy" width="120" height="79"><span>Activity</span></button>
           <button class="thumb" type="button" data-shot="conflicts" data-alt="Conflicts screen with keep source, keep destination and keep both" data-caption="Changed on both sides? You choose — nothing is overwritten."><img src="assets/shots/conflicts.webp" alt="" loading="lazy" width="120" height="79"><span>Conflicts</span></button>
         </div>
