@@ -14,10 +14,22 @@ export function downloadUrl(name) {
   return `https://github.com/${REPO}/releases/latest/download/${name}`;
 }
 
+// "Syncport-macOS.dmg" in release v0.3.0 -> "Syncport-0.3.0-macOS.dmg"
+export function versionedName(release, name) {
+  const version = (release?.tag_name || "").replace(/^v/, "");
+  return version ? name.replace("Syncport-", `Syncport-${version}-`) : name;
+}
+
+// The release's file for this download: the name with the version first, else the plain name.
+function findAsset(release, name) {
+  if (!release || release === "error") return undefined;
+  const byName = (n) => (release.assets || []).find((a) => a.name === n);
+  return byName(versionedName(release, name)) || byName(name);
+}
+
 // Direct link to a file in this release; falls back to latest/download when unknown.
 export function assetUrl(release, name) {
-  const a = release && release !== "error" ? (release.assets || []).find((x) => x.name === name) : null;
-  return a?.browser_download_url || downloadUrl(name);
+  return findAsset(release, name)?.browser_download_url || downloadUrl(name);
 }
 
 // Order matters: phones first (iOS says "like Mac OS X", Android says "Linux").
@@ -34,10 +46,7 @@ export function detectOS(userAgent = "", platform = "") {
 // release: GitHub release JSON, null (no release yet) or "error" (couldn't ask).
 // On "error" assume files exist, so an API hiccup never blocks a download.
 export function availability(release) {
-  const present = new Set(
-    release && release !== "error" ? (release.assets || []).map((a) => a.name) : [],
-  );
-  return Object.fromEntries(ALL_ASSETS.map((n) => [n, release === "error" || present.has(n)]));
+  return Object.fromEntries(ALL_ASSETS.map((n) => [n, release === "error" || !!findAsset(release, n)]));
 }
 
 export function versionLabel(release) {
