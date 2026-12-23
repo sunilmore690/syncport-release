@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "version": "0.4.3",
-  "notes": "Syncport now has a dark look, and the text editor shows code in colour.\n\n- Choose Auto, Light or Dark in Settings. Auto follows your Mac. The text editor uses the same choice.\n- Colours for JSON, YAML, JavaScript, TypeScript, Vue, HTML, CSS, Python, PHP, Go, Java, SQL, shell scripts, Markdown and many more.\n- Line numbers, and matching brackets are marked.\n- Find and replace with Command-F.\n- Tab indents, using the spaces or tabs the file already has.\n- Turn on \"Wrap long lines\" to read long lines without scrolling sideways.\n- Syncport asks before it quits if a file has unsaved changes, and waits with updates until you save or close it.\n",
-  "publishedAt": "2026-12-23T12:05:41Z",
+  "version": "0.4.4",
+  "notes": "The dark look is now easier on the eyes.\n\n- Soft grey and off-white replace near-black and bright white.\n- Dialogs and right-click menus stand out from the page behind them.\n- The number next to Conflicts, hint text in fields and the Word file icon are easier to read.\n- In the light look, grey and red text is a little stronger.\n",
+  "publishedAt": "2026-12-23T13:05:32Z",
   "artifacts": [
     {
-      "url": "https://github.com/sunilmore690/syncport-release/releases/download/v0.4.3/Syncport-macOS-universal.zip",
+      "url": "https://github.com/sunilmore690/syncport-release/releases/download/v0.4.4/Syncport-macOS-universal.zip",
       "platform": "darwin",
-      "size": 39671716,
+      "size": 39671624,
       "digestAlgo": "sha512",
-      "digest": "GKqAaIzyk8hLenII8+OG7atHgIL7yUh2AUUFAqvth7MYPOOifpD0qRqoaHm9eDQx0OAm5ztGfxFszq1DVkfZPA==",
+      "digest": "qBemKCE8f4xKc3Tuxz1fl4LJF7cx42V1MwMIEDZ8/W3/IwVyNL7/pSSWgD3D74ualgbsF5qPy04PAWZLdfzflA==",
       "signatureAlgo": "ed25519ph",
-      "signature": "259AL4GUh2wDAhkhMiKXp6Oqq98ROHab77y3k0ndBHagrD455xUDjao0gDHb0ePC2qa+IuwbzVFp2kS6H5pRDA=="
+      "signature": "N7emh+QZTgYPPfBrxGwJzCyUWRfhXLOJLn0uLYQeUeBW139efJ8D28GEqU9Z5bdIPy34KY8U7RupQ3T3GF3bBA=="
     }
   ]
 }
