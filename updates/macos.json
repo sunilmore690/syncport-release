@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "version": "0.4.1",
-  "notes": "Syncport can now update itself. From this version on, you no longer download new versions by hand.\n\n- Syncport looks for a new version when it starts and once a day. You can also check in Settings, under About.\n- When there is one, you see it in the sidebar with a list of what is new. Click Update to install it.\n- Nothing is installed without your click, and Syncport does not restart while a sync or transfer is running.\n- Every update is checked before it is installed. A changed or damaged download is refused.\n- Your connections, sync pairs and history are kept.\n",
-  "publishedAt": "2026-12-23T10:36:32Z",
+  "version": "0.4.2",
+  "notes": "You can now edit text files inside Syncport, on any connection.\n\n- On the Files screen, right-click a text file and choose Edit, or select it and click Edit in the bar above the list.\n- It opens plain text, CSV, JSON, YAML, settings files and most programming files, such as JavaScript, Vue and Python, up to 1 MB.\n- Save with the Save button or Command-S. Syncport tells you if the file changed since you opened it, and asks before closing with unsaved changes.\n- If a save is cut off, the old version of the file is put back, or kept next to it.\n- Right-clicking files and folders also offers Download, Rename and Delete.\n",
+  "publishedAt": "2026-12-23T11:09:12Z",
   "artifacts": [
     {
-      "url": "https://github.com/sunilmore690/syncport-release/releases/download/v0.4.1/Syncport-macOS-universal.zip",
+      "url": "https://github.com/sunilmore690/syncport-release/releases/download/v0.4.2/Syncport-macOS-universal.zip",
       "platform": "darwin",
-      "size": 38484706,
+      "size": 38519113,
       "digestAlgo": "sha512",
-      "digest": "Q247vXQiBHFcGVfsQnh3eUb79Aet0R5EQJbNK7A6WAf7D0Xly5W/fLN4B6xzRVwSAe5XA04zc7CjqpDrTI7wYw==",
+      "digest": "SSiHhoa3TVikUgmCf4uqHoWaSBr2ylP5AllWL/Ix6Sw8aJKqpy+K7PnO4+DwgjmI5zSMrodrnYjaZ85L22x2xg==",
       "signatureAlgo": "ed25519ph",
-      "signature": "Vo7a3zX2skjhZa8aubzMs0SIMC8VZxzTQX5Av1gGkd5vDv0Akd36NJCjLu1UH11ZVYTjSStaPKfZ9w47xxr/Cg=="
+      "signature": "saWG0KklWUsfhrGyfCEixm80cHS0FkFVRmQ6U3GXuOZjFE+lsj11TL/wis8I6xe7kw5IAewn26pu1qAJut3YBw=="
     }
   ]
 }
