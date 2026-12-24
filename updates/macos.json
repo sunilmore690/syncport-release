@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "version": "0.4.4",
-  "notes": "The dark look is now easier on the eyes.\n\n- Soft grey and off-white replace near-black and bright white.\n- Dialogs and right-click menus stand out from the page behind them.\n- The number next to Conflicts, hint text in fields and the Word file icon are easier to read.\n- In the light look, grey and red text is a little stronger.\n",
-  "publishedAt": "2026-12-23T13:05:32Z",
+  "version": "0.5.0",
+  "notes": "Transfers are faster, and folders with thousands of files open quickly.\n\n- Large files are downloaded in several parts at once. Uploads to S3, Azure and network shares (SMB) do the same.\n- Uploading and downloading many small files takes less time, most of all on S3 and SFTP.\n- S3 folders with thousands of files open in seconds. The Files screen shows when a file was uploaded to S3; syncs still use the original file time.\n- On the Files screen you can search in a folder, sort by name, size or time, and see how many files and folders there are.\n- If AWS is set up on your Mac, an Amazon S3 connection can use that account, so you don't need to type access keys. Syncport doesn't store those keys.\n- If Syncport stops in the middle of a transfer, the unfinished file is no longer copied as if it were one of your files.\n",
+  "publishedAt": "2026-12-24T03:02:28Z",
   "artifacts": [
     {
-      "url": "https://github.com/sunilmore690/syncport-release/releases/download/v0.4.4/Syncport-macOS-universal.zip",
+      "url": "https://github.com/sunilmore690/syncport-release/releases/download/v0.5.0/Syncport-macOS-universal.zip",
       "platform": "darwin",
-      "size": 39671624,
+      "size": 39700041,
       "digestAlgo": "sha512",
-      "digest": "qBemKCE8f4xKc3Tuxz1fl4LJF7cx42V1MwMIEDZ8/W3/IwVyNL7/pSSWgD3D74ualgbsF5qPy04PAWZLdfzflA==",
+      "digest": "Bchmzjnl3oQjJGrggVqHaN4T2sGN6NUZ/fzHeTwGe9kFL2jT05lV4k0txhAROS1yn0+vITGeiWKlM4ePJg8ipA==",
       "signatureAlgo": "ed25519ph",
-      "signature": "N7emh+QZTgYPPfBrxGwJzCyUWRfhXLOJLn0uLYQeUeBW139efJ8D28GEqU9Z5bdIPy34KY8U7RupQ3T3GF3bBA=="
+      "signature": "1O3r6Bx1mfNFT9QCKwLANprrUHIsOp+0KWT098ugiycaxTZhere5dhxMkMWCxFcpe1nf7xluKRo+BDeIo22qAg=="
     }
   ]
 }
