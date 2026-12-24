@@ -41,7 +41,7 @@ a { color: var(--brand); }
 
 /* hero */
 .hero { background: linear-gradient(180deg, var(--brand) 0%, var(--brand-dark) 100%); color: #fff; text-align: center; padding: 64px 0 0; overflow: hidden; }
-.hero h1 { font-size: clamp(32px, 6vw, 52px); line-height: 1.1; margin: 0 auto; max-width: 720px; }
+.hero h1 { font-size: clamp(32px, 6vw, 52px); line-height: 1.1; margin: 0 auto; max-width: 720px; text-wrap: balance; }
 .lead { font-size: clamp(16px, 2.2vw, 19px); color: var(--brand-light); max-width: 620px; margin: 16px auto 0; }
 .hero-actions { margin-top: 28px; display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
 .hero-note { font-size: 13px; color: var(--brand-light); margin: 12px 0 0; }
@@ -59,6 +59,15 @@ h3 { margin: 0 0 6px; font-size: 17px; }
 .card { border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; background: #fff; }
 .card p { margin: 0; color: var(--muted); font-size: 14px; }
 .works-with { text-align: center; color: #64748b; font-size: 14px; margin-top: 24px; }
+
+/* use cases */
+.cases { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.case { display: flex; flex-direction: column; gap: 10px; }
+.case h3 { margin: 0; }
+.case strong { color: var(--ink); }
+.case .route { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 10px; color: var(--ink); font-weight: 600; }
+.route span:not(.arrow) { background: #eaf3fc; border-radius: 6px; padding: 4px 10px; }
+.arrow { color: var(--brand); font-size: 18px; }
 
 /* gallery */
 .gallery-main { display: block; margin: 0 auto; max-width: 860px; width: 100%; padding: 0; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: 0 12px 32px rgba(15,23,42,.12); background: #fff; cursor: zoom-in; }
@@ -106,10 +115,10 @@ textarea { resize: vertical; }
 .footer-inner { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
 
 @media (max-width: 760px) {
-  .grid3, .grid2, .row2 { grid-template-columns: 1fr; }
+  .grid3, .grid2, .row2, .cases { grid-template-columns: 1fr; }
   .nav nav { gap: 14px; }
   .nav nav a { font-size: 14px; }
-  .nav nav a[href="#features"], .nav nav a[href="#about"] { display: none; }
+  .nav nav a[href="#use-cases"], .nav nav a[href="#features"], .nav nav a[href="#about"] { display: none; }
   .section { padding: 48px 0; }
   .thumb { width: 96px; }
 }
