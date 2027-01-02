@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "version": "0.5.0",
-  "notes": "Transfers are faster, and folders with thousands of files open quickly.\n\n- Large files are downloaded in several parts at once. Uploads to S3, Azure and network shares (SMB) do the same.\n- Uploading and downloading many small files takes less time, most of all on S3 and SFTP.\n- S3 folders with thousands of files open in seconds. The Files screen shows when a file was uploaded to S3; syncs still use the original file time.\n- On the Files screen you can search in a folder, sort by name, size or time, and see how many files and folders there are.\n- If AWS is set up on your Mac, an Amazon S3 connection can use that account, so you don't need to type access keys. Syncport doesn't store those keys.\n- If Syncport stops in the middle of a transfer, the unfinished file is no longer copied as if it were one of your files.\n",
-  "publishedAt": "2026-12-24T03:02:28Z",
+  "version": "0.5.2",
+  "notes": "Syncport now tells you when a quick sync has finished.\n\n- With notifications set to every sync that changes files, a sync that took less than about half a second showed no notification. Now it does.\n- On Windows, the tabs on the Files screen no longer have a stray scrollbar next to them.\n",
+  "publishedAt": "2027-01-02T08:41:19Z",
   "artifacts": [
     {
-      "url": "https://github.com/sunilmore690/syncport-release/releases/download/v0.5.0/Syncport-macOS-universal.zip",
+      "url": "https://github.com/sunilmore690/syncport-release/releases/download/v0.5.2/Syncport-macOS-universal.zip",
       "platform": "darwin",
-      "size": 39700041,
+      "size": 39701494,
       "digestAlgo": "sha512",
-      "digest": "Bchmzjnl3oQjJGrggVqHaN4T2sGN6NUZ/fzHeTwGe9kFL2jT05lV4k0txhAROS1yn0+vITGeiWKlM4ePJg8ipA==",
+      "digest": "92dCTlH9L3y3CPExn7Y66cJf1n269ScF7FuIDVVDXB8SvseqVx5LHyPiIZCXeZo9TQFmII9+Hk9zib3X4CJdkg==",
       "signatureAlgo": "ed25519ph",
-      "signature": "1O3r6Bx1mfNFT9QCKwLANprrUHIsOp+0KWT098ugiycaxTZhere5dhxMkMWCxFcpe1nf7xluKRo+BDeIo22qAg=="
+      "signature": "c/KWdaYZt+ockZPflnTdw1Wk2DjksyYDZCtzvubE+CnLm09Et8kQYdyvN0yURDSWbZNggEKJBjWKRgd1wvSqAA=="
     }
   ]
 }
